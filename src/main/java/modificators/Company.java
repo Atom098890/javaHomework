@@ -23,7 +23,7 @@ public class Company {
     }
 
     void printInfo() {
-        System.out.println("companyName: " + companyName);
+        System.out.println("companyName: " + companyName + ", employeeID: " + employeeID);
         System.out.println("Employee Name: " + this.employeeName);
     }
 }

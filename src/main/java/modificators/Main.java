@@ -27,6 +27,8 @@ public class Main {
         University studentThree = new University(3, "Peter");
         University.changeUniversityName("Harvard");
         studentOne.printStudentInfo();
+        studentTwo.printStudentInfo();
+        studentThree.printStudentInfo();
 
         System.out.println("-------------------");
         GameSettings firstGame = new GameSettings("Shark", 0);

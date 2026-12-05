@@ -6,7 +6,7 @@ public class MathConstants {
 
 
     static double calculateCircleArea(double r) {
-        return r * r;
+        return PI * r * r;
     }
 
     static double calculateCircumference(double r) {
